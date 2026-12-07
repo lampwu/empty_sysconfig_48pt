@@ -1,27 +1,17 @@
 [
    {
       "directory" : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM",
-      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\" -DF280013x=1 -xc",
+      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\" -xc",
       "file"      : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device/device.c"
    },
    {
       "directory" : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM",
-      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\" -DF280013x=1",
+      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\"",
       "file"      : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device/f280013x_codestartbranch.asm"
    },
    {
       "directory" : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM",
-      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\" -DF280013x=1 -xc",
+      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\" -xc",
       "file"      : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/empty_sysconfig_main.c"
-   },
-   {
-      "directory" : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM",
-      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\" -DF280013x=1 -xc",
-      "file"      : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg/board.c"
-   },
-   {
-      "directory" : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM",
-      "command"   : "clang++ -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt\" -I\"C:/ti/C2000Ware_26_01_00_00\" -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/device\" -I\"C:/ti/C2000Ware_26_01_00_00/driverlib/f280013x/driverlib/\" -I\"C:/ti/ccs2110/ccs/tools/compiler/ti-cgt-c2000_25.11.1.LTS/include\" -DDEBUG -DRAM -I\"C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg\" -DF280013x=1 -xc",
-      "file"      : "C:/Users/Administrator/workspace_ccstheia/empty_sysconfig_48pt/CPU1_RAM/syscfg/c2000ware_libraries.c"
    }
 ]
